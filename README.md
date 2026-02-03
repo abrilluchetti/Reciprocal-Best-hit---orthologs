@@ -1,6 +1,6 @@
-# Ortholog identification between *Sinorhizobium meliloti* SM2011 and *Rhizobium favelukesii* LPU83
+# Ortholog identification between *Sinorhizobium meliloti* 2011 and *Rhizobium favelukesii* LPU83
 
-This repository contains a Python pipeline to identify orthologous genes between *Sinorhizobium meliloti* SM2011 and strain LPU83 using a reciprocal best hit (RBH) strategy complemented with synteny-based rescue. Used in Luchetti et al. 2026. 
+This repository contains a Python pipeline to identify orthologous genes between *Sinorhizobium meliloti* 2011 and strain LPU83 using a reciprocal best hit (RBH) strategy complemented with synteny-based rescue. Used in Luchetti et al. 2026. 
 
 ## Overview of the pipeline
 
